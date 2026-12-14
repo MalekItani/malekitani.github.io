@@ -19,10 +19,10 @@ selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true  # includes social icons at the bottom of the page
 ---
 
-I am the Co-Founder of [Hearvana.ai](https://www.hearvana.ai), a Seattle-based startup building real-time, on-device AI that gives both people and machines superhuman hearing.
+In 2025, I co-founded [Hearvana.ai](https://www.hearvana.ai), a Seattle-based startup building real-time, on-device AI that gives both people and machines superhuman hearing.
 
-I received my Ph.D. in Electrical Engineering from the University of Washington, where I was advised by Prof. [Shyam Gollakota](https://homes.cs.washington.edu/~gshyam/) in the Mobile Intelligence Lab at the Paul G. Allen School of Computer Science & Engineering.
+In 2026, received my Ph.D. in Electrical Engineering from the University of Washington, where I was advised by Prof. [Shyam Gollakota](https://homes.cs.washington.edu/~gshyam/) in the Mobile Intelligence Lab at the Paul G. Allen School of Computer Science & Engineering.
 
 My research spans mobile systems, embedded systems, deep learning, audio and speech, and small-scale robotics. I'm most interested in the places where these fields meet.
 
-Before UW, I received my bachelor's in Electrical and Computer Engineering from the American University of Beirut, where I worked with Prof. [Joseph Costantine](https://www.aub.edu.lb/pages/profile.aspx?memberId=jc14) in the Electromagnetics Lab.
+Before UW, I received my bachelor's in Electrical and Computer Engineering in 2021 from the American University of Beirut, where I worked with Prof. [Joseph Costantine](https://www.aub.edu.lb/pages/profile.aspx?memberId=jc14) in the Electromagnetics Lab.
